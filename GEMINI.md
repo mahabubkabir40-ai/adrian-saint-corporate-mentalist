@@ -66,7 +66,7 @@ Every city hub (`corporate-magician-[city].html`) must include:
 
 ---
 
-## 4. CURRENT STATUS OF ALL 110 LIVE LOCATION PAGES
+## 4. CURRENT STATUS OF ALL 125 LIVE LOCATION PAGES
 
 ### A. Original 60 Location Pages
 * **California (19)**: Anaheim, Beverly Hills, Garden Grove, Huntington Beach, Irvine, Los Angeles, Napa, Newport Beach, Orange County, Palm Desert, Palm Springs, San Diego, San Francisco, San Jose, Santa Ana, Santa Barbara, Santa Monica, Temecula.
@@ -143,11 +143,33 @@ Every city hub (`corporate-magician-[city].html`) must include:
 
 *Generator Script Reference*: `build_group_d_pages.py`
 
+### F. Group E: 15 Major US & Canadian Convention Hubs (Published in December & Live)
+51. **Hartford, CT**: `corporate-magician-hartford.html` (Connecticut Convention Center) — Phone: `(833) 570-5966`
+52. **Stamford, CT**: `corporate-magician-stamford.html` (Greenwich / Stamford Financial Corridor) — Phone: `(833) 570-5966`
+53. **Jersey City, NJ**: `corporate-magician-jersey-city.html` (Hudson Waterfront / Liberty Science Center) — Phone: `(833) 570-5966`
+54. **Newark, NJ**: `corporate-magician-newark.html` (NJPAC / Prudential Center / Short Hills) — Phone: `(833) 570-5966`
+55. **Buffalo, NY**: `corporate-magician-buffalo.html` (Buffalo Convention Center / Niagara Falls) — Phone: `(833) 570-5966`
+56. **Albany, NY**: `corporate-magician-albany.html` (Albany Capital Center / Saratoga Springs) — Phone: `(833) 570-5966`
+57. **Norfolk, VA**: `corporate-magician-norfolk.html` (Hilton Norfolk The Main / Waterside) — Phone: `(833) 570-5966`
+58. **Greenville, SC**: `corporate-magician-greenville.html` (Greenville Convention Center / BMW Hub) — Phone: `(833) 570-5966`
+59. **Jacksonville, FL**: `corporate-magician-jacksonville.html` (Hyatt Riverfront / TPC Sawgrass) — Phone: `(833) 570-5966`
+60. **Albuquerque, NM**: `corporate-magician-albuquerque.html` (Albuquerque Convention Center / Sandia Resort) — Phone: `(833) 570-5966`
+61. **Spokane, WA**: `corporate-magician-spokane.html` (Spokane Convention Center / Davenport Grand) — Phone: `(833) 570-5966`
+62. **Madison, WI**: `corporate-magician-madison.html` (Monona Terrace / Capitol Square) — Phone: `(833) 570-5966`
+63. **Lexington, KY**: `corporate-magician-lexington.html` (Central Bank Center / Keeneland) — Phone: `(833) 570-5966`
+64. **Montreal, QC**: `corporate-magician-montreal.html` (Palais des congrès de Montréal) — Phone: `(833) 570-5966`
+65. **Calgary, AB**: `corporate-magician-calgary.html` (BMO Centre at Stampede Park / TELUS Convention Centre) — Phone: `(833) 570-5966`
+
+*Generator Script Reference*: `build_group_e_pages.py`
+
 ---
 
-## 5. NOVEMBER 50-LOCATION EXPANSION STATUS: 100% COMPLETE
+## 5. DECEMBER EXPANSION ROADMAP (35 REMAINING TO REACH 160)
 
-All 50 planned November expansion locations across Group A (10), Group B (15), Group C (15), and Group D (10) have been generated, verified, added to `sitemap.xml` and `vercel.json`, and published live to production—bringing total general corporate magician hubs to **110 live pages** (plus the 10 localized holiday hubs and 1 national holiday landing page).
+All 50 planned November locations (Groups A–D) and **Group E (15)** in December are live (**125 general corporate hubs** + 25 holiday location hubs + 1 national holiday landing page). Remaining December groups:
+* **Group F (15 Luxury Resorts & Retreats)**: Dana Point, Laguna Beach, Carlsbad, La Jolla, La Quinta, Carmel, Monterey, Maui, Honolulu, Santa Fe, Jackson Hole, Amelia Island, Sea Island, Big Sky, Banff.
+* **Group G (10 CA/SW Drive-In Corridors)**: Costa Mesa, Burbank, Glendale, Culver City, El Segundo, Torrance, Oakland, Palo Alto, Mountain View, Henderson.
+* **Group H (10 Fortune 500 & Sunbelt Satellites)**: Alpharetta, Buckhead, Bethesda, Tysons, Reston, Schaumburg, Oak Brook, Coral Gables, St. Petersburg, Clearwater.
 
 ---
 

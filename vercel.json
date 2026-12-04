@@ -2226,6 +2226,231 @@
       "source": "/holiday-denver",
       "destination": "/corporate-holiday-party-entertainment-denver",
       "permanent": true
+    },
+    {
+      "source": "/corporate-mentalist-hartford",
+      "destination": "/corporate-magician-hartford",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-macigian-hartford",
+      "destination": "/corporate-magician-hartford",
+      "permanent": true
+    },
+    {
+      "source": "/hartford",
+      "destination": "/corporate-magician-hartford",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-mentalist-stamford",
+      "destination": "/corporate-magician-stamford",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-macigian-stamford",
+      "destination": "/corporate-magician-stamford",
+      "permanent": true
+    },
+    {
+      "source": "/stamford",
+      "destination": "/corporate-magician-stamford",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-mentalist-jersey-city",
+      "destination": "/corporate-magician-jersey-city",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-macigian-jersey-city",
+      "destination": "/corporate-magician-jersey-city",
+      "permanent": true
+    },
+    {
+      "source": "/jersey-city",
+      "destination": "/corporate-magician-jersey-city",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-mentalist-newark",
+      "destination": "/corporate-magician-newark",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-macigian-newark",
+      "destination": "/corporate-magician-newark",
+      "permanent": true
+    },
+    {
+      "source": "/newark",
+      "destination": "/corporate-magician-newark",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-mentalist-buffalo",
+      "destination": "/corporate-magician-buffalo",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-macigian-buffalo",
+      "destination": "/corporate-magician-buffalo",
+      "permanent": true
+    },
+    {
+      "source": "/buffalo",
+      "destination": "/corporate-magician-buffalo",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-mentalist-albany",
+      "destination": "/corporate-magician-albany",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-macigian-albany",
+      "destination": "/corporate-magician-albany",
+      "permanent": true
+    },
+    {
+      "source": "/albany",
+      "destination": "/corporate-magician-albany",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-mentalist-norfolk",
+      "destination": "/corporate-magician-norfolk",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-macigian-norfolk",
+      "destination": "/corporate-magician-norfolk",
+      "permanent": true
+    },
+    {
+      "source": "/norfolk",
+      "destination": "/corporate-magician-norfolk",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-mentalist-greenville",
+      "destination": "/corporate-magician-greenville",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-macigian-greenville",
+      "destination": "/corporate-magician-greenville",
+      "permanent": true
+    },
+    {
+      "source": "/greenville",
+      "destination": "/corporate-magician-greenville",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-mentalist-jacksonville",
+      "destination": "/corporate-magician-jacksonville",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-macigian-jacksonville",
+      "destination": "/corporate-magician-jacksonville",
+      "permanent": true
+    },
+    {
+      "source": "/jacksonville",
+      "destination": "/corporate-magician-jacksonville",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-mentalist-albuquerque",
+      "destination": "/corporate-magician-albuquerque",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-macigian-albuquerque",
+      "destination": "/corporate-magician-albuquerque",
+      "permanent": true
+    },
+    {
+      "source": "/albuquerque",
+      "destination": "/corporate-magician-albuquerque",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-mentalist-spokane",
+      "destination": "/corporate-magician-spokane",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-macigian-spokane",
+      "destination": "/corporate-magician-spokane",
+      "permanent": true
+    },
+    {
+      "source": "/spokane",
+      "destination": "/corporate-magician-spokane",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-mentalist-madison",
+      "destination": "/corporate-magician-madison",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-macigian-madison",
+      "destination": "/corporate-magician-madison",
+      "permanent": true
+    },
+    {
+      "source": "/madison",
+      "destination": "/corporate-magician-madison",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-mentalist-lexington",
+      "destination": "/corporate-magician-lexington",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-macigian-lexington",
+      "destination": "/corporate-magician-lexington",
+      "permanent": true
+    },
+    {
+      "source": "/lexington",
+      "destination": "/corporate-magician-lexington",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-mentalist-montreal",
+      "destination": "/corporate-magician-montreal",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-macigian-montreal",
+      "destination": "/corporate-magician-montreal",
+      "permanent": true
+    },
+    {
+      "source": "/montreal",
+      "destination": "/corporate-magician-montreal",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-mentalist-calgary",
+      "destination": "/corporate-magician-calgary",
+      "permanent": true
+    },
+    {
+      "source": "/corporate-macigian-calgary",
+      "destination": "/corporate-magician-calgary",
+      "permanent": true
+    },
+    {
+      "source": "/calgary",
+      "destination": "/corporate-magician-calgary",
+      "permanent": true
     }
   ]
 }
